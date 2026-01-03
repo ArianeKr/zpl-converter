@@ -1,0 +1,6 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+httpx[http2]==0.27.2
+Pillow==10.4.0
+pypdf==5.1.0
